@@ -1,0 +1,4 @@
+rela world example of Singleton Design pattern
+ 1. logging system
+ 2.DB connection
+ 3. configuration manager
