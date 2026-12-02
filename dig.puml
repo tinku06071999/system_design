@@ -1,0 +1,6 @@
+@startuml
+interface DesignPatterns.FactoryDesignPattern.SimpleFactoryMethod.BurgerKing {
+~ void prepare()
+}
+
+@enduml
