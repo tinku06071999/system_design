@@ -1,0 +1,56 @@
+@startuml
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.SimpleBurger {
++ void prepare()
+}
+
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.PremiumBurger {
++ void prepare()
+}
+
+interface DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerKing {
+~ void prepare()
+}
+
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.PremiumWheatBurger {
++ void prepare()
+}
+
+interface DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerFactory {
+~ BurgerKing create(String)
+}
+
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.StandardWheatBurger {
++ void prepare()
+}
+
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.SimpleWheatBurger {
++ void prepare()
+}
+
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.StandardBurger {
++ void prepare()
+}
+
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.Client {
++ {static} void main(String[])
+}
+
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.VermaBurger {
++ BurgerKing create(String)
+}
+
+class DesignPatterns.FactoryDesignPattern.FactoryMethod.SharmaBurger {
++ BurgerKing create(String)
+}
+
+
+
+DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerKing <|.. DesignPatterns.FactoryDesignPattern.FactoryMethod.SimpleBurger
+DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerKing <|.. DesignPatterns.FactoryDesignPattern.FactoryMethod.PremiumBurger
+DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerKing <|.. DesignPatterns.FactoryDesignPattern.FactoryMethod.PremiumWheatBurger
+DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerKing <|.. DesignPatterns.FactoryDesignPattern.FactoryMethod.StandardWheatBurger
+DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerKing <|.. DesignPatterns.FactoryDesignPattern.FactoryMethod.SimpleWheatBurger
+DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerKing <|.. DesignPatterns.FactoryDesignPattern.FactoryMethod.StandardBurger
+DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerFactory <|.. DesignPatterns.FactoryDesignPattern.FactoryMethod.VermaBurger
+DesignPatterns.FactoryDesignPattern.FactoryMethod.BurgerFactory <|.. DesignPatterns.FactoryDesignPattern.FactoryMethod.SharmaBurger
+@enduml

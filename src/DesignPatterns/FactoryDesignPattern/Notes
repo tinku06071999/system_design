@@ -1,0 +1,19 @@
+Factory Design pattern: Used to separate the businses logics from the object creation logic, because when we are writing bussines
+                        logic and creating the objects there that may be create confusion and decrease the readability.
+                        so by applying the factory design method we increase the readability and decreases the confusion.
+
+
+             CLIENT ------Give me Object------> Factory
+                    <------Object-------------
+
+
+Concept/AIM : we will create a separate class that gives us objects that we want in our business logic or somewhere else or
+                create objects so that business logic and object creation logic are separate.
+
+
+Factory:
+        1. simple factory
+        2. factory method
+        3.Abstract factory method
+
+--- simple factory method -> a simple class that decides which concrete class to instantiate.
