@@ -49,7 +49,7 @@ public class ParkingLot {
         }else if(vehicleType.equalsIgnoreCase("Truck")) {
             return trucSpots;
         }
-                return new int[][]{new int[]{-1}};
+        return new int[][]{new int[]{-1}};
     }
 
     public boolean removeVehicle(Ticket ticketReciept){

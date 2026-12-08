@@ -7,7 +7,7 @@ public class Main {
     public static void main(String[] args) {
         ParkingLot parkingLot = new ParkingLot();
         TicketManager ticketManager = new TicketManager();
-        ParkingLotManager parkingLotManager = new ParkingLotManager();
+        ParkingLotManager parkingLotManager = new ParkingLotManager(parkingLot, ticketManager);
         System.out.println("Welcome to Parking Lot System");
         System.out.println("Please select the option from below");
         Entry entry;
@@ -47,7 +47,8 @@ public class Main {
                     vehicleType = sc.next();
                     vehicleType = vehicleType;
                     int[][] parkedSpots = parkingLotManager.getParkedSpots(vehicleType);
-                    if (parkedSpots[0][0] == -1 && parkedSpots[0][1] == -1) {
+                    System.out.println(parkedSpots[0][0] + " " + parkedSpots[0][1]);
+                    if (parkedSpots[0][0] == 0) {
                         System.out.println("No " + vehicleType + " vehicles are currently parked in the parking lot.");
                     } else {
                         System.out.println("List of " + vehicleType + " vehicles currently parked in the parking lot:");

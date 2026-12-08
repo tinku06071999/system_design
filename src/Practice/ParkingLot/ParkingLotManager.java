@@ -8,8 +8,13 @@ public class ParkingLotManager {
     private HashMap<String, Car> cars = new HashMap<>();
     private HashMap<String, Truc> trucs = new HashMap<>();
 
-    ParkingLot parkingLot = new ParkingLot();
-    TicketManager ticketManager = new TicketManager();
+    private final ParkingLot parkingLot;
+    private final TicketManager ticketManager;
+
+    public ParkingLotManager(ParkingLot parkingLot, TicketManager ticketManager) {
+        this.parkingLot = parkingLot;
+        this.ticketManager = ticketManager;
+    }
 
     public Ticket parkVehicle(Vehicle vehicle) {
         int[] emptySpots;
