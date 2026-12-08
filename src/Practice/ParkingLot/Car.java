@@ -4,13 +4,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Car implements Vehicle{
-    private final String vehicleType = "Car";
+    private final String vehicleType = "CAR";
     private String vehicleNumber;
-    private List<String> listOfCars = new ArrayList<>();
 
     public Car(String vehicleNumber) {
         this.vehicleNumber = vehicleNumber;
-        listOfCars.add(vehicleNumber);
     }
 
     @Override
@@ -22,8 +20,5 @@ public class Car implements Vehicle{
     public String getVehicleNumber() {
         return vehicleNumber;
     }
-    @Override
-    public List<String> getVehicles() {
-        return listOfCars;
-    }
+
 }

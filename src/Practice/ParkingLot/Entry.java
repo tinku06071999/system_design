@@ -1,24 +1,31 @@
 package Practice.ParkingLot;
 
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+
 public class Entry {
-    private String vehicleType;
-    private String vehicleNumber;
 
-    private ParkingLot parkingLot;
-
+    private Vehicle vehicle;
 
     public  Entry(String vehicleType, String vehicleNumber) {
-        this.vehicleType = vehicleType;
-        this.vehicleNumber = vehicleNumber;
-    }
-    public void park() {
-        boolean isParked = parkingLot.parkVehicle(vehicleType, vehicleNumber);
-        if (isParked) {
-            System.out.println("Vehicle parked successfully.");
-        } else {
-            System.out.println("Failed to park the vehicle.");
+        if (vehicleType.equalsIgnoreCase("Bike")){
+            vehicle = new Bike(vehicleNumber);
+        }else if(vehicleType.equalsIgnoreCase("Car")){
+            vehicle = new Car(vehicleNumber);
+        }else if(vehicleType.equalsIgnoreCase("Truck")){
+            vehicle = new Truc(vehicleNumber);
         }
     }
-
+    public void park(ParkingLotManager parkingLotManager, ParkingLot parkingLot) {
+         String vehicleType = vehicle.getVehicleType();
+         String vehicleNumber = vehicle.getVehicleNumber();
+         Ticket ticketReceipt = parkingLotManager.parkVehicle(this.vehicle);
+         if(ticketReceipt != null){
+             System.out.println("vehicle parked check the ticket details above:");
+         }else{
+             System.out.println("vehicle not parked!");
+         }
+         return;
+    }
 
 }

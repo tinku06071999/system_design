@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Truc implements Vehicle{
-    private final String vehicleType = "Truc";
+    private final String vehicleType = "TRUCK";
     private String vehicleNumber;
     List<String> listOfTrucs = new ArrayList<>();
 
@@ -22,9 +22,6 @@ public class Truc implements Vehicle{
     public String getVehicleNumber() {
         return vehicleNumber;
     }
-    @Override
-    public List<String> getVehicles() {
-        return listOfTrucs;
-    }
+
 
 }
