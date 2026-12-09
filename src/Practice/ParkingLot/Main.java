@@ -47,7 +47,7 @@ public class Main {
                     vehicleType = sc.next();
                     vehicleType = vehicleType;
                     int[][] parkedSpots = parkingLotManager.getParkedSpots(vehicleType);
-                    System.out.println(parkedSpots[0][0] + " " + parkedSpots[0][1]);
+//                    System.out.println(parkedSpots[0][0] + " " + parkedSpots[0][1]);
                     if (parkedSpots[0][0] == 0) {
                         System.out.println("No " + vehicleType + " vehicles are currently parked in the parking lot.");
                     } else {
