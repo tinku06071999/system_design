@@ -1,2 +1,3 @@
-package solid_design_principal.InterfaceSegregationPrincipal;public interface Shape3D {
+package solid_design_principal.InterfaceSegregationPrincipal;
+public interface Shape3D {
 }
